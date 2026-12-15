@@ -1,0 +1,10 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "korteks",
+  "description": "Knowledge and workflows for writing tests with the Neyron (Cucumber + Spring) and Overcell (Gherkin → Gatling) frameworks: test standard, feature style, every step, and skills for API, web, load and coverage work.",
+  "author": {
+    "name": "Husan Mammadzade"
+  },
+  "repository": "https://github.com/husanmzada/korteks",
+  "keywords": ["neyron", "overcell", "cucumber", "gatling", "qa", "test-automation"]
+}

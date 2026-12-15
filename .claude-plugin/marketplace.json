@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "korteks",
+  "owner": {
+    "name": "Husan Mammadzade"
+  },
+  "metadata": {
+    "description": "Claude Code plugin for the Neyron and Overcell test frameworks"
+  },
+  "plugins": [
+    {
+      "name": "korteks",
+      "source": "./",
+      "description": "Knowledge and workflows for Neyron and Overcell tests"
+    }
+  ]
+}
